@@ -4,8 +4,12 @@ import { useTranslations } from 'next-intl';
 import { Link } from '@/i18n/routing';
 
 const socialLinks = [
-  { icon: Github, href: '', label: 'GitHub' },
-  { icon: Linkedin, href: '', label: 'LinkedIn' },
+  { icon: Github, href: 'https://github.com/RogerKobs', label: 'GitHub' },
+  {
+    icon: Linkedin,
+    href: 'https://www.linkedin.com/in/roger-gabriel-schneider-kobs-24608218b/',
+    label: 'LinkedIn',
+  },
 ];
 
 const resumeLink = '/curriculo.pdf';
@@ -36,7 +40,6 @@ export function Navigation() {
           {tHero('tagline') || ''}
         </p>
 
-        {/* Navegação */}
         <ul className='space-y-1'>
           {navItems.map((item) => (
             <li key={item.href}>
@@ -58,7 +61,6 @@ export function Navigation() {
       </div>
 
       <div className='space-y-6'>
-        {/* Links Sociais */}
         <div className='flex items-center gap-4'>
           {socialLinks.map((social) => (
             <a
@@ -74,7 +76,6 @@ export function Navigation() {
           ))}
         </div>
 
-        {/* Download do Currículo */}
         <a
           href={resumeLink}
           download

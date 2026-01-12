@@ -24,7 +24,6 @@ export async function GET(
     const content = await fs.readFile(projectPath, 'utf-8');
     return NextResponse.json({ content, slug, locale });
   } catch {
-    // Tenta fallback para pt.md se o arquivo do locale não existir
     if (locale === 'en') {
       try {
         const fallbackPath = path.join(

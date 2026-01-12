@@ -22,11 +22,18 @@ export interface ProjectMeta {
 
 export const projectsMeta: ProjectMeta[] = [
   {
-    slug: 'agro-guia-backend',
-    title: 'Agro Guia Backend',
-    description: 'Backend do projeto Agro Guia',
-    coverImage: '/projects/agro-guia-backend/cover.png',
-    tags: ['NodeJS', 'TypeScript', 'NestJS', 'PostgreSQL', 'Docker'],
+    slug: 'agro-guia',
+    title: 'Agro Guia',
+    description: 'Projeto Agro Guia',
+    coverImage: '/projects/agro-guia/cover.png',
+    tags: [
+      'ViteJS',
+      'TypeScript',
+      'React Native',
+      'NestJS',
+      'Prisma',
+      'Docker',
+    ],
     date: '2026',
   },
 ];
@@ -57,13 +64,17 @@ export async function getProjectContent(
   }
 }
 
-export function getProjectImages(slug: string): string[] {
-  const baseUrl = `/projects/${slug}`;
-  return [
-    `${baseUrl}/screenshot-1.png`,
-    `${baseUrl}/screenshot-2.png`,
-    `${baseUrl}/screenshot-3.png`,
-  ];
+export async function getProjectImages(slug: string): Promise<string[]> {
+  try {
+    const response = await fetch(`/api/projects/${slug}/images`);
+    if (!response.ok) {
+      return [];
+    }
+    const data = await response.json();
+    return data.images || [];
+  } catch {
+    return [];
+  }
 }
 
 export async function getProjectBySlug(
@@ -73,8 +84,10 @@ export async function getProjectBySlug(
   const meta = getProjectMetaBySlug(slug);
   if (!meta) return undefined;
 
-  const content = await getProjectContent(slug, locale);
-  const images = getProjectImages(slug);
+  const [content, images] = await Promise.all([
+    getProjectContent(slug, locale),
+    getProjectImages(slug),
+  ]);
 
   return {
     ...meta,
