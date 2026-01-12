@@ -1,0 +1,96 @@
+{
+  "nav": {
+    "about": "About",
+    "experience": "Experience",
+    "projects": "Projects",
+    "downloadResume": "Download Resume"
+  },
+  "hero": {
+    "role": "Front-End Developer",
+    "tagline": ""
+  },
+  "about": {
+    "title": "About",
+    "paragraphs": [
+      "I’m a Front-End Developer with experience building modern web applications and scalable digital products. I mainly work with React, TypeScript, and the modern front-end ecosystem, developing rich interfaces, dynamic forms, and solutions focused on performance, usability, and long-term maintainability.",
+      "Throughout my career, I’ve worked in different environments such as software houses and SaaS products, contributing to a variety of projects, including delivery platforms with real-time communication, Open Finance systems, no-code tools inspired by n8n, and solutions for the insurance industry. I also have experience with dynamic PDF generation, API integrations, cloud services, and event tracking for user behavior analysis.",
+      "I focus on writing clean, reusable, and well-structured code, always aligned with best development practices. I value collaboration, knowledge sharing, and continuous improvement, aiming to grow technically while contributing to the creation of stable, well-designed products that deliver real value to end users."
+    ]
+  },
+  "experience": {
+    "title": "Experience",
+    "present": "Present",
+    "items": [
+      {
+        "period": "2024 - Present",
+        "title": "Front-End Developer",
+        "company": "Segfy",
+        "companyUrl": "https://www.segfy.com/",
+        "description": "Worked on the development of isolated front-end bundles for insurance quotation across multiple segments, including residential, auto, condominium, life, business, travel, and health insurance. Built complex and dynamic forms using React and ViteJS, focusing on performance and context isolation. Implemented event tracking and analytics using PostHog to analyze user behavior. Developed dynamic insurance quote PDF generation using React, allowing document customization and editing. Implemented guided tours to improve user experience and onboarding.",
+        "technologies": [
+          "ReactJS",
+          "TypeScript",
+          "ViteJS",
+          "Material UI",
+          "PostHog",
+          "PDF Generation",
+          "Analytics",
+          "Guided Tours"
+        ]
+      },
+      {
+        "period": "2021 - 2024",
+        "title": "Front-End Developer",
+        "company": "Null Bug",
+        "companyUrl": "https://www.proteo.com.br/",
+        "description": "Worked as a Front-End Developer in a software house environment, contributing to multiple mid- and large-scale projects. Developed the web version of a delivery application with features such as order management, real-time chat using WebSockets, user registration, cashback system, and notifications. Contributed to the development of an Open Finance platform, enabling integration with multiple bank accounts, consolidated statements, payments, and permission management, using React Hook Form and Yup for advanced form validation. Led the front-end development of a no-code platform inspired by n8n, implementing visual workflows with React Flow, file management integrated with AWS S3, and a dynamic task management system similar to ClickUp, with configurable fields, attachments, comments, and activity logs.",
+        "technologies": [
+          "ReactJS",
+          "TypeScript",
+          "NextJS",
+          "Material UI",
+          "React Hook Form",
+          "Yup",
+          "WebSocket",
+          "React Flow",
+          "AWS S3",
+          "HTML",
+          "CSS",
+          "No-Code Platforms"
+        ]
+      },
+      {
+        "period": "2020 - 2021",
+        "title": "Full Stack Developer",
+        "company": "Parseint",
+        "companyUrl": "https://sischef.com/",
+        "description": "Worked as a Full Stack Developer on restaurant management systems. Contributed to the development and maintenance of the Sischef platform, including inventory management, POS, fiscal invoice issuance, and integrations with delivery marketplaces such as iFood, Aiqfome, and Rappi. Participated in the development of QRPedir, a digital menu system with product management and a complete ordering flow. Developed a desktop application using Electron for printer management and integration, enabling automatic printing of incoming orders through direct backend communication.",
+        "technologies": [
+          "ReactJS",
+          "JavaScript",
+          "Java",
+          "PostgreSQL",
+          "Electron",
+          "REST APIs",
+          "Delivery Integrations",
+          "POS Systems",
+          "Fiscal Systems"
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projects",
+    "backToProjects": "Back to projects",
+    "viewAllProjects": "View all projects",
+    "loading": "Loading...",
+    "notFound": "Project not found"
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  },
+  "metadata": {
+    "title": "Roger Kobs | Front-End Developer",
+    "description": "Portfolio and resume of Roger Kobs, Front-End Developer"
+  }
+}

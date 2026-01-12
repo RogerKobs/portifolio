@@ -1,0 +1,96 @@
+{
+  "nav": {
+    "about": "Sobre",
+    "experience": "Experiência",
+    "projects": "Projetos",
+    "downloadResume": "Download Currículo"
+  },
+  "hero": {
+    "role": "Desenvolvedor Front-End",
+    "tagline": ""
+  },
+  "about": {
+    "title": "Sobre",
+    "paragraphs": [
+      "Sou desenvolvedor Front-End com experiência na construção de aplicações web modernas e produtos digitais escaláveis. Atuo principalmente com React, TypeScript e o ecossistema atual de front-end, desenvolvendo interfaces ricas, formulários dinâmicos e soluções focadas em performance, usabilidade e manutenção de longo prazo.",
+      "Ao longo da minha trajetória, trabalhei em diferentes contextos, como software houses e produtos SaaS, participando de projetos variados, incluindo plataformas de delivery com comunicação em tempo real, sistemas Open Finance, ferramentas no-code inspiradas no n8n e soluções voltadas ao mercado de seguros. Também possuo experiência com geração dinâmica de documentos em PDF, integrações com APIs, serviços em nuvem e rastreamento de eventos para análise de comportamento do usuário.",
+      "Tenho como foco escrever código limpo, reutilizável e bem estruturado, sempre alinhado a boas práticas de desenvolvimento. Valorizo a colaboração, a troca de conhecimento e a melhoria contínua, buscando evoluir tecnicamente e contribuir para a criação de produtos estáveis, bem projetados e com impacto real para o usuário final."
+    ]
+  },
+  "experience": {
+    "title": "Experiência",
+    "present": "Presente",
+    "items": [
+      {
+        "period": "2024 - Presente",
+        "title": "Desenvolvedor Front-End",
+        "company": "Segfy",
+        "companyUrl": "https://www.segfy.com/",
+        "description": "Atuação no desenvolvimento de bundles front-end independentes para cotação de seguros nos ramos residencial, automóvel, condomínio, vida, empresarial, viagem e saúde. Criação de formulários complexos e dinâmicos utilizando React e ViteJS, com foco em performance e isolamento de contexto. Implementação de rastreamento de eventos e analytics com PostHog para análise de comportamento do usuário. Desenvolvimento de geração dinâmica de orçamentos em PDF utilizando React, permitindo personalização e edição dos documentos. Implementação de tours guiados para melhorar a experiência e o onboarding dos usuários.",
+        "technologies": [
+          "ReactJS",
+          "TypeScript",
+          "ViteJS",
+          "Material UI",
+          "PostHog",
+          "PDF Generation",
+          "Analytics",
+          "Guided Tours"
+        ]
+      },
+      {
+        "period": "2021 - 2024",
+        "title": "Desenvolvedor Front-End",
+        "company": "Null Bug",
+        "companyUrl": "https://www.proteo.com.br/",
+        "description": "Atuação como desenvolvedor Front-End em software house, participando de múltiplos projetos de médio e grande porte. Desenvolvimento da versão web de um aplicativo de delivery com funcionalidades como pedidos, chat em tempo real via WebSocket, cadastro de usuários, sistema de cashback e notificações. Participação no desenvolvimento de uma plataforma Open Finance, permitindo integração com múltiplas contas bancárias, visualização de extratos consolidados, pagamentos e gerenciamento de permissões, utilizando React Hook Form e Yup para validação avançada de formulários. Desenvolvimento completo do front-end de uma plataforma no-code inspirada no n8n, com criação de fluxos visuais utilizando React Flow, gerenciamento de arquivos com integração à AWS S3, sistema de tarefas dinâmico semelhante ao ClickUp, com campos configuráveis, anexos, comentários e registro de logs de atividades.",
+        "technologies": [
+          "ReactJS",
+          "TypeScript",
+          "NextJS",
+          "Material UI",
+          "React Hook Form",
+          "Yup",
+          "WebSocket",
+          "React Flow",
+          "AWS S3",
+          "HTML",
+          "CSS",
+          "No-Code Platforms"
+        ]
+      },
+      {
+        "period": "2020 - 2021",
+        "title": "Desenvolvedor Full Stack",
+        "company": "Parseint",
+        "companyUrl": "https://sischef.com/",
+        "description": "Atuação como desenvolvedor Full Stack em sistemas de gestão para restaurantes. Desenvolvimento e manutenção da plataforma Sischef, com funcionalidades como gestão de estoque, PDV, emissão de notas fiscais e integrações com marketplaces de delivery como iFood, Aiqfome e Rappi. Participação no desenvolvimento do QRPedir, um sistema de cardápio digital com cadastro de produtos e fluxo completo de pedidos. Desenvolvimento de uma aplicação desktop em Electron para gerenciamento e integração de impressoras, permitindo a impressão automática de pedidos recebidos, com comunicação direta com o backend.",
+        "technologies": [
+          "ReactJS",
+          "JavaScript",
+          "Java",
+          "PostgreSQL",
+          "Electron",
+          "REST APIs",
+          "Delivery Integrations",
+          "POS Systems",
+          "Fiscal Systems"
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projetos",
+    "backToProjects": "Voltar para projetos",
+    "viewAllProjects": "Ver todos os projetos",
+    "loading": "Carregando...",
+    "notFound": "Projeto não encontrado"
+  },
+  "footer": {
+    "rights": "Todos os direitos reservados."
+  },
+  "metadata": {
+    "title": "Roger Kobs | Desenvolvedor Front-End",
+    "description": "Portfólio e currículo de Roger Kobs, desenvolvedor front-end"
+  }
+}
